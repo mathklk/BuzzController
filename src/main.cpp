@@ -13,10 +13,10 @@ struct Buzzer {
 };
 
 std::array<Buzzer, N> buzzers = {
-  Buzzer(25, KEY_F1),
-  Buzzer(26, KEY_F2),
-  Buzzer(27, KEY_F3),
-  Buzzer(9,  KEY_F4)
+  Buzzer(25, KEY_F21),
+  Buzzer(26, KEY_F22),
+  Buzzer(27, KEY_F23),
+  Buzzer(9,  KEY_F24)
 };
 
 BleKeyboard bleKeyboard("BuzzController");
